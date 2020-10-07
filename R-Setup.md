@@ -28,7 +28,9 @@ In RStudio, there is a little `>`, this is where you can input your code. For fu
 
 We are going to try and install a package called `devtools`. We do this with the command `install.packages("devtools")`. So type `install.packages("devtools")` and hit Enter. If all goes well, once everything's done running, you should see the little `>` again. Now try to import the `devtools` package using the command `library(devtools)`.
 
-If you see no error messages, you are good to go, and we will download a few more packages now. If you have an error message, you most likely don't have openssl installed on your machine. See the section **`brew install openssl`** below to fix your issue, then come back here to install the rest of the packages we'll use.
+If you have an error message, you most likely don't have openssl installed on your machine. See the section **`brew install openssl`** below to fix your issue, then come back here to install the rest of the packages we'll use.
+
+If you see no error messages, you are good to go, and we will download a few more packages now.
 
 Let's install some more packages with the following commands.
 
