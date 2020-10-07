@@ -61,6 +61,10 @@ Here are some settings I like. I will use the format `[Right-hand menu] -> [Top 
     - Untick "Show margin"
     - Click Apply!
 
+- R Markdown -> Basic
+    - Untick "Show output inline for all R Markdown documents"
+    - Click Apply!
+
 - Appearance
     - Pick an editor theme that suits your style and preference. I prefer "Tomorrow Night 80s", because it is dark and easy on the eyes.
     - Click Apply!
