@@ -1,4 +1,4 @@
 Welcome to the code-alongs wiki!
 
-* [Getting started with R](./R-setup)
-* Getting started with python
+* [Getting Started with R](./R-Setup)
+* Getting Started with Python
