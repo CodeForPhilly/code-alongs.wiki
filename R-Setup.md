@@ -1,3 +1,5 @@
+Currently we're only providing instructions for installing R on Mac OS X, but if you are using Windows or Linux, please let us know and we can add instructions for you, too!
+
 # Mac OS X
 
 Installing R and RStudio should be fairly straightforward, all you have to do is follow the steps below. In short, we will download the R programming language onto our machines, followed by the RStudio development environment, and finally install some wonderful packages.
